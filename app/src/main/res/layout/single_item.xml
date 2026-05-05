@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:cardElevation="8dp"
+    android:layout_margin="5dp"
+    app:cardCornerRadius="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:src="@drawable/ic_launcher_background"
+            android:id="@+id/doctor_photo"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Doctor name"
+            android:layout_margin="6dp"
+            android:textSize="24sp"
+            android:textColor="@color/black"
+            android:id="@+id/doctor_name"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Doctor description"
+            android:textSize="18sp"
+            android:layout_margin="6dp"
+            android:id="@+id/doctor_description"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Doctor location"
+            android:textSize="18sp"
+            android:layout_margin="6dp"
+            android:id="@+id/doctor_location"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Doctor cost"
+            android:textSize="20sp"
+            android:textColor="#F6E235"
+            android:textStyle="bold"
+            android:layout_margin="6dp"
+            android:id="@+id/appointment_cost"/>
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Book Now"
+            android:layout_margin="6dp"
+            android:textSize="20sp"
+            android:id="@+id/purchase"/>
+
+
+    </LinearLayout>
+
+
+
+</androidx.cardview.widget.CardView>
