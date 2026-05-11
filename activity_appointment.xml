@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Appointment">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+<!--        Doctor Icon-->
+        <ImageView
+            android:id="@+id/doctor_photo"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:gravity="center"
+            android:background="#036EF6"
+            android:layout_gravity="center"
+            android:layout_marginBottom="16dp"/>
+
+<!--        Name-->
+        <TextView
+            android:id="@+id/doctor_name"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Dr Name"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_gravity="center"/>
+
+
+<!--        Info Section-->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="About Doctor"
+            android:textStyle="bold"/>
+
+
+        <TextView
+            android:id="@+id/doctor_description"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Experienced Doctor with 10+ years of expereince"
+            android:textSize="14sp"
+            android:textColor="#036EF6"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:id="@+id/doctor_location"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Doctor Location"
+            android:layout_marginBottom="12dp"/>
+
+<!--        Booking Inputs-->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Select Date"
+            android:textStyle="bold"/>
+
+        <EditText
+            android:id="@+id/appointment_date"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="YYYY-MM-DD"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Select Time"
+            android:textStyle="bold"/>
+
+
+        <EditText
+            android:id="@+id/appointment_time"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:hint="HH:MM"
+            android:padding="12dp"
+            android:layout_marginBottom="12dp"/>
+
+<!--        BOOK BUTTON-->
+        <Button
+            android:id="@+id/btnbookappointment"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Book Appointment"
+            />
+
+
+    </LinearLayout>
+
+</ScrollView>
